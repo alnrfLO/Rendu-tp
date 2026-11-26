@@ -64,11 +64,11 @@ h2{
 }
 
 .droite item {
-  border: solid 2px white;    /* contour plein autour de chaque item */
+  border: solid 2px white;
   margin: 10px;
   padding: 10px;
   border-radius: 5px;
-  flex: 1;                    /* pour qu’ils prennent chacun la même largeur */
+  flex: 1;
   text-align: center;
 }
 

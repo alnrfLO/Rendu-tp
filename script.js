@@ -13,7 +13,6 @@ document.addEventListener("DOMContentLoaded", () => {
         });
     }
 
-    // Modal preview when clicking a TP card
     const modal = document.getElementById('tp-modal');
     const modalTitle = document.getElementById('modal-title');
     const modalDesc = document.getElementById('modal-desc');
@@ -23,7 +22,6 @@ document.addEventListener("DOMContentLoaded", () => {
     const openModalFor = (card, href) => {
         if (!modal) return;
         modalTitle.textContent = card.querySelector('h3') ? card.querySelector('h3').textContent : '';
-        // Prefer a dedicated data-comment attribute; fall back to the <p> content
         modalDesc.textContent = card.dataset.comment || (card.querySelector('p') ? card.querySelector('p').textContent : '');
         modalOpen.setAttribute('href', href || (card.querySelector('a') ? card.querySelector('a').getAttribute('href') : '#'));
         modal.setAttribute('aria-hidden', 'false');
@@ -40,13 +38,11 @@ document.addEventListener("DOMContentLoaded", () => {
 
     document.querySelectorAll('.tp-card').forEach(card => {
         card.addEventListener('click', (e) => {
-            // Find href from inner link if available
             const link = card.querySelector('a');
             const href = link ? link.getAttribute('href') : '#';
             openModalFor(card, href);
         });
 
-        // Prevent inner link from navigating immediately; show modal instead
         const innerLink = card.querySelector('a');
         if (innerLink) {
             innerLink.addEventListener('click', (ev) => {
@@ -64,7 +60,6 @@ document.addEventListener("DOMContentLoaded", () => {
         });
     }
 
-    // Close with Escape
     window.addEventListener('keydown', (e) => {
         if (e.key === 'Escape') closeModal();
     });

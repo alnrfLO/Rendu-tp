@@ -10,7 +10,6 @@ document.addEventListener('DOMContentLoaded', function () {
     btn.setAttribute('aria-expanded', opened ? 'true' : 'false');
   });
 
-  // Close when clicking a nav link (on small screens)
   nav.addEventListener('click', function (e) {
     if (e.target.tagName.toLowerCase() === 'a' && window.innerWidth <= 979) {
       nav.classList.remove('open');
@@ -18,7 +17,6 @@ document.addEventListener('DOMContentLoaded', function () {
     }
   });
 
-  // Click outside closes menu on small screens
   document.addEventListener('click', function (e) {
     if (window.innerWidth <= 979) {
       if (!nav.contains(e.target) && !btn.contains(e.target) && nav.classList.contains('open')) {
@@ -28,7 +26,6 @@ document.addEventListener('DOMContentLoaded', function () {
     }
   });
 
-  // Escape closes the menu
   document.addEventListener('keydown', function (e) {
     if (e.key === 'Escape' && nav.classList.contains('open')) {
       nav.classList.remove('open');
@@ -37,7 +34,6 @@ document.addEventListener('DOMContentLoaded', function () {
     }
   });
 
-  // On resize ensure menu closed when enlarging
   window.addEventListener('resize', function () {
     if (window.innerWidth > 979) {
       nav.classList.remove('open');

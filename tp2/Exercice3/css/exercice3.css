@@ -1,8 +1,8 @@
 #container {
     display: grid;
     height: 50Vh;
-    grid-template-columns: repeat(5, 1fr); /* 6 colonnes égales */
-    grid-template-rows: repeat(5, 100px);  /* 6 lignes de 100px chacune */
+    grid-template-columns: repeat(5, 1fr);
+    grid-template-rows: repeat(5, 100px);
     
     
   }

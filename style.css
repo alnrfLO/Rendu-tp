@@ -14,7 +14,6 @@ html, body {
   transition: background 0.6s ease, color 0.6s ease;
 }
 
-/* Theme variables required by footer and light theme */
 :root {
   --primary-color: #0ff;
   --footer-border: rgba(0,255,255,0.3);
@@ -23,7 +22,6 @@ html, body {
   --text-color-primary: white;
 }
 
-/* Canvas starfield fills the viewport and sits behind content */
 canvas#stars {
   position: fixed;
   top: 0;
@@ -66,7 +64,6 @@ canvas#stars {
             opacity: 1;
         }
  
-/* Page layout and components */
 header {
   background: linear-gradient(180deg, rgba(255,255,255,0.02), transparent);
   padding: 48px 1rem;
@@ -76,7 +73,6 @@ header {
 }
 header p { opacity: 0.85; margin-top: 8px; }
 
-/* Header logo */
 .header-logo {
   width: 88px;
   height: 88px;
@@ -92,7 +88,6 @@ header p { opacity: 0.85; margin-top: 8px; }
   .header-logo { width: 64px; height: 64px; margin-bottom: 8px; }
 }
 
-/* Navigation */
 nav {
   display: flex;
   justify-content: center;
@@ -123,7 +118,6 @@ nav a:hover {
   position: relative;
 }
 
-/* Search input styling */
 #search {
   width: 100%;
   max-width: 720px;
@@ -148,7 +142,6 @@ nav a:hover {
   box-shadow: 0 10px 30px rgba(0,255,255,0.06);
 }
 
-/* Light theme adjustments for search */
 body.light-theme #search {
   background: #eaf6ff;
   color: #03304a;
@@ -159,7 +152,6 @@ body.light-theme #search {
   #search { padding: 10px 14px; max-width: 100%; }
 }
 
-/* Cards/grid for TP list (used on /Pages/tp.html etc.) */
 .tp-container {
   display: grid;
   grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
@@ -191,7 +183,6 @@ body.light-theme #search {
   font-weight: 700;
 }
 
-/* Generic button */
 .btn {
   display: inline-block;
   padding: 10px 14px;
@@ -201,24 +192,21 @@ body.light-theme #search {
   border: 1px solid rgba(255,255,255,0.04);
 }
 
-/* Make sure main content floats above canvas */
 main, header, nav, .section, .tp-container, footer, .main-footer { position: relative; z-index: 2; }
 
-/* Responsive tweaks */
 @media (max-width: 640px) {
   header h1 { font-size: 1.4rem; }
   .section { padding: 28px 1rem; }
   nav { gap: 12px; }
 }
 
-/* Modal preview styles */
 .modal {
   position: fixed;
   inset: 0;
   display: none;
   align-items: center;
   justify-content: center;
-  background: rgba(0,0,0,0.78); /* darker overlay for better contrast */
+  background: rgba(0,0,0,0.78);
   backdrop-filter: blur(6px);
   z-index: 9999;
   padding: 20px;

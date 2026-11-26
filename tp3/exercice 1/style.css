@@ -11,11 +11,10 @@ body{
 }
 main{max-width:900px;padding:2rem;text-align:center}
 
-/* Bloc fixe 300 × 200 */
 .box{
   width:300px;
   height:200px;
-  background:#3498db; /* couleur par défaut */
+  background:#3498db;
   color:#fff;
   display:flex;
   align-items:center;
@@ -26,14 +25,12 @@ main{max-width:900px;padding:2rem;text-align:center}
   margin:1.5rem auto;
 }
 
-/* Lorsque la largeur devient < 960px */
 @media (max-width: 960px){
-  .box{ background:#f39c12; /* couleur 2 */ }
+  .box{ background:#f39c12; }
 }
 
-/* Lorsque la largeur devient < 480px */
 @media (max-width: 480px){
-  .box{ background:#e74c3c; /* couleur 3 */ }
+  .box{ background:#e74c3c; }
 }
 
 .hint{opacity:.9;font-size:.95rem}
